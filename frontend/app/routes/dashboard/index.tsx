@@ -32,7 +32,17 @@ const Dashboard = () => {
     isPending: boolean;
   };
 
-  if (isPending) {
+  // Если воркспейс не выбран в URL
+  if (!workspaceId) {
+    return (
+      <div className="flex h-[50vh] items-center justify-center">
+        <p className="text-muted-foreground">Пожалуйста, выберите воркспейс для просмотра дашборда.</p>
+      </div>
+    );
+  }
+
+  // Если данные еще грузятся или объект data еще не пришел
+  if (isPending || !data) {
     return (
       <div>
         <Loader />

@@ -1,0 +1,10 @@
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+frontend/.react-router/
+frontend/build/
+.env
+*.env
+openssl_demo/*_keypair.pem
+openssl_demo/*.csr.pem
+openssl_demo/*.key
